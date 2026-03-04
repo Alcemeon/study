@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="uk" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MathQuest: Сапер — навчальна математична гра, де потрібно розв'язувати задачі щоб знешкодити міни.">
+  <meta name="keywords" content="математика, сапер, навчальна гра, math minesweeper">
+  <title>MathQuest: Сапер — Навчальна математична гра</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">💣</span>
+        <span class="logo-text"><span>MathQuest</span></span>
+      </a>
+
+      <nav class="nav" id="main-nav">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active">Головна</a></li>
+          <li><a href="game.html" class="nav-link">Грати</a></li>
+          <li><a href="#about" class="nav-link">Про гру</a></li>
+          <li><a href="#how-it-works" class="nav-link">Як працює</a></li>
+          <li><a href="#reviews" class="nav-link">Відгуки</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Перемикач теми">
+          <span class="theme-icon">🌙</span>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Меню">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+      <!-- Floating decorations -->
+      <span class="hero-floating" style="top:15%;left:10%;animation-delay:0s;font-size:2.5rem;">🔢</span>
+      <span class="hero-floating" style="top:25%;right:12%;animation-delay:1s;font-size:2rem;">💣</span>
+      <span class="hero-floating" style="bottom:20%;left:15%;animation-delay:2s;font-size:1.8rem;">🚩</span>
+      <span class="hero-floating" style="top:60%;right:8%;animation-delay:3s;font-size:2.2rem;">🧮</span>
+      <span class="hero-floating" style="bottom:30%;right:25%;animation-delay:0.5s;font-size:1.5rem;">⭐</span>
+      <span class="hero-floating" style="top:40%;left:5%;animation-delay:1.5s;font-size:1.7rem;">📐</span>
+
+      <div class="hero-content">
+        <span class="hero-badge">🎓 Навчання через гру</span>
+        <h1 class="hero-title">
+          <span>MathQuest:</span><br>Математичний Сапер
+        </h1>
+        <p class="hero-description">
+          Класичний сапер з інноваційним підходом — розв'язуйте математичні задачі,
+          щоб знешкодити міни та покращити свої навички!
+        </p>
+        <div class="hero-actions">
+          <a href="game.html" class="btn btn-primary btn-lg">🎮 Грати зараз</a>
+          <a href="#about" class="btn btn-secondary btn-lg">📖 Дізнатись більше</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title reveal">Про гру</h2>
+        <p class="section-subtitle reveal">
+          Поєднання логіки сапера та математичних завдань для ефективного навчання
+        </p>
+
+        <div class="grid-4">
+          <article class="card feature-card reveal delay-1">
+            <div class="feature-icon">🧠</div>
+            <h3>Розвиток мислення</h3>
+            <p>Тренуйте логічне та аналітичне мислення, розв'язуючи задачі різного рівня складності.</p>
+          </article>
+
+          <article class="card feature-card reveal delay-2">
+            <div class="feature-icon">📊</div>
+            <h3>Відсотки та дроби</h3>
+            <p>Вивчайте відсотки, дроби, рівняння в ігровій формі — від простого до складного.</p>
+          </article>
+
+          <article class="card feature-card reveal delay-3">
+            <div class="feature-icon">🏆</div>
+            <h3>Система досягнень</h3>
+            <p>Заробляйте зірки, покращуйте рекорди та змагайтесь з таблицею лідерів.</p>
+          </article>
+
+          <article class="card feature-card reveal delay-4">
+            <div class="feature-icon">📱</div>
+            <h3>Грайте будь-де</h3>
+            <p>Адаптивний дизайн працює на будь-якому пристрої — від смартфона до десктопа.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== HOW IT WORKS ===== -->
+    <section class="section" id="how-it-works" style="background: var(--bg-secondary);">
+      <div class="container">
+        <h2 class="section-title reveal">Як це працює</h2>
+        <p class="section-subtitle reveal">
+          П'ять простих кроків до математичного мастерства
+        </p>
+
+        <div class="timeline" style="max-width:700px;margin:0 auto;">
+          <div class="timeline-item reveal" data-step="1">
+            <h3>🎯 Оберіть складність</h3>
+            <p>Легка (8×8), Середня (16×16) або Важка (16×30) — знайдіть свій рівень.</p>
+          </div>
+
+          <div class="timeline-item reveal delay-1" data-step="2">
+            <h3>👆 Відкривайте клітинки</h3>
+            <p>Натисніть на клітинку, щоб розкрити її. Цифри показують кількість мін навколо.</p>
+          </div>
+
+          <div class="timeline-item reveal delay-2" data-step="3">
+            <h3>🧮 Розв'яжіть задачу</h3>
+            <p>Щоб поставити прапорець на міну, потрібно правильно відповісти на математичне запитання.</p>
+          </div>
+
+          <div class="timeline-item reveal delay-3" data-step="4">
+            <h3>⚡ Слідкуйте за життями</h3>
+            <p>Неправильна відповідь — втрата одного з трьох життів. Будьте уважні!</p>
+          </div>
+
+          <div class="timeline-item reveal delay-4" data-step="5">
+            <h3>🏆 Здобудьте перемогу</h3>
+            <p>Відкрийте всі безпечні клітинки, щоб виграти! Заробіть до 3 зірок за найкращий результат.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== REVIEWS ===== -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <h2 class="section-title reveal">Відгуки гравців</h2>
+        <p class="section-subtitle reveal">Що кажуть наші користувачі</p>
+
+        <div class="carousel reveal" style="max-width:700px;margin:0 auto;">
+          <div class="carousel-track">
+            <div class="carousel-slide">
+              <div class="review-card">
+                <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">"Нарешті математика стала цікавою! Мій син грає щодня і вже набагато краще рахує в умі. Чудова ідея поєднати сапер з задачами."</p>
+                <div class="review-author">
+                  <div class="review-avatar">О</div>
+                  <div><div class="review-name">Оксана М.</div><div class="review-role">Мама учня 5 класу</div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-slide">
+              <div class="review-card">
+                <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">"Використовую на уроках як додатковий матеріал. Діти у захваті! Змагаються хто більше зірок зібрав. Рекомендую колегам."</p>
+                <div class="review-author">
+                  <div class="review-avatar">І</div>
+                  <div><div class="review-name">Ігор В.</div><div class="review-role">Вчитель математики</div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-slide">
+              <div class="review-card">
+                <div class="review-stars">⭐⭐⭐⭐</div>
+                <p class="review-text">"Класна гра! Я пройшов важкий рівень на 3 зірки. Тепер відсотки та рівняння взагалі не проблема. Хочу ще рівнів!"</p>
+                <div class="review-author">
+                  <div class="review-avatar">Д</div>
+                  <div><div class="review-name">Дмитро К.</div><div class="review-role">Учень 7 класу</div></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-slide">
+              <div class="review-card">
+                <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                <p class="review-text">"Граю з донькою по вечорах. Це як тренажер для мозку — і весело, і корисно. Дуже подобається темна тема!"</p>
+                <div class="review-author">
+                  <div class="review-avatar">А</div>
+                  <div><div class="review-name">Андрій Л.</div><div class="review-role">Батько учениці 4 класу</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-controls reveal" style="max-width:700px;margin:var(--spacing-lg) auto 0;">
+          <button class="carousel-btn carousel-prev" aria-label="Попередній">◀</button>
+          <div class="carousel-dots"></div>
+          <button class="carousel-btn carousel-next" aria-label="Наступний">▶</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== STATISTICS ===== -->
+    <section class="section" id="stats" style="background: var(--bg-secondary);">
+      <div class="container">
+        <h2 class="section-title reveal">Наша статистика</h2>
+        <p class="section-subtitle reveal">Цифри, якими ми пишаємось</p>
+
+        <div class="stats-grid">
+          <article class="card stat-card reveal delay-1">
+            <div class="stat-number" data-counter="15000" data-suffix="+">0</div>
+            <div class="stat-label">Активних гравців</div>
+          </article>
+
+          <article class="card stat-card reveal delay-2">
+            <div class="stat-number" data-counter="250000" data-suffix="+">0</div>
+            <div class="stat-label">Зіграних партій</div>
+          </article>
+
+          <article class="card stat-card reveal delay-3">
+            <div class="stat-number" data-counter="1200000" data-suffix="+">0</div>
+            <div class="stat-label">Розв'язаних задач</div>
+          </article>
+
+          <article class="card stat-card reveal delay-4">
+            <div class="stat-number" data-counter="98" data-suffix="%">0</div>
+            <div class="stat-label">Задоволених користувачів</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section class="cta-section">
+      <div class="container">
+        <h2>Готові до математичної пригоди? 🚀</h2>
+        <p>Почніть грати безкоштовно прямо зараз та покращуйте свої навички!</p>
+        <a href="game.html" class="btn btn-lg">🎮 Розпочати гру</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-section">
+        <h3>💣 MathQuest: Сапер</h3>
+        <p style="color:var(--text-secondary);font-size:var(--font-size-sm);margin-top:var(--spacing-sm);">
+          Навчальна математична гра, що робить вивчення математики захопливим та ефективним.
+        </p>
+        <div class="social-links" style="margin-top:var(--spacing-md);">
+          <a href="#" class="social-link" aria-label="Facebook">📘</a>
+          <a href="#" class="social-link" aria-label="Instagram">📸</a>
+          <a href="#" class="social-link" aria-label="YouTube">🎬</a>
+          <a href="#" class="social-link" aria-label="Telegram">✈️</a>
+        </div>
+      </div>
+
+      <div class="footer-section">
+        <h3>Навігація</h3>
+        <a href="index.html" class="footer-link">Головна</a>
+        <a href="game.html" class="footer-link">Грати</a>
+        <a href="#about" class="footer-link">Про гру</a>
+        <a href="#stats" class="footer-link">Статистика</a>
+      </div>
+
+      <div class="footer-section">
+        <h3>Ресурси</h3>
+        <a href="#how-it-works" class="footer-link">Як грати</a>
+        <a href="#reviews" class="footer-link">Відгуки</a>
+        <a href="#" class="footer-link">FAQ</a>
+        <a href="#" class="footer-link">Підтримка</a>
+      </div>
+
+      <div class="footer-section">
+        <h3>Контакти</h3>
+        <a href="mailto:info@mathquest.ua" class="footer-link">📧 info@mathquest.ua</a>
+        <a href="#" class="footer-link">📱 +380 (XX) XXX-XX-XX</a>
+        <a href="#" class="footer-link">📍 Україна</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 MathQuest: Сапер. Всі права захищені. Зроблено з ❤️ в Україні.</p>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button class="scroll-top" id="scroll-top" aria-label="Вгору">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
